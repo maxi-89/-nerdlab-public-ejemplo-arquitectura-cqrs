@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DiffGenerationConfig">
+    <option name="sourceModelValue" value="cqrs.main:entityManagerFactory" />
+    <option name="targetDbValue" value="7ebe761b-ba04-4b5d-931d-f9abdaf3c13d" />
+  </component>
+</project>
